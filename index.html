@@ -1,170 +1,123 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Teresa So | Resume</title>
-  <style>
-    body {
-      font-family: "Helvetica Neue", Arial, sans-serif;
-      background-color: #121212;
-      color: #e0e0e0;
-      margin: 0;
-      padding: 0;
-      line-height: 1.6;
-    }
-
-    header {
-      background-color: #500000; /* Texas A&M Maroon */
-      color: white;
-      text-align: center;
-      padding: 2rem 1rem;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-    }
-
-    header h1 {
-      margin: 0;
-      font-size: 2.2rem;
-    }
-
-    header h3 {
-      margin-top: 0.5rem;
-      font-weight: normal;
-      font-size: 1.1rem;
-    }
-
-    .container {
-      max-width: 900px;
-      margin: 2rem auto;
-      background: #1e1e1e;
-      padding: 2rem 3rem;
-      border-radius: 10px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
-    }
-
-    img {
-      display: block;
-      margin: 1rem auto;
-      border-radius: 12px;
-      max-width: 100%;
-      height: auto;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
-    }
-
-    h2 {
-      border-bottom: 2px solid #500000;
-      padding-bottom: 0.3rem;
-      color: #aeb6ff;
-      margin-top: 2rem;
-    }
-
-    ul {
-      list-style-type: disc;
-      padding-left: 1.5rem;
-    }
-
-    li {
-      margin-bottom: 0.8rem;
-    }
-
-    strong {
-      color: #ffffff;
-    }
-
-    em {
-      color: #cccccc;
-    }
-
-    footer {
-      text-align: center;
-      padding: 1rem;
-      margin-top: 2rem;
-      font-size: 0.9rem;
-      color: #aaaaaa;
-    }
-
-    @media (max-width: 600px) {
-      .container {
-        padding: 1.5rem;
-      }
-      header h1 {
-        font-size: 1.7rem;
-      }
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teresa So — Southern Light</title>
+  <meta name="description" content="Southern Light, new paintings by Teresa So made after study in New Zealand and Australia.">
+  <meta property="og:title" content="Teresa So — Southern Light">
+  <meta property="og:description" content="New paintings from New Zealand and Australia, with earlier collections of koi, portraits, and rodeo work.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://teresasooo2-ai.github.io/">
+  <meta property="og:image" content="https://teresasooo2-ai.github.io/images/southern-hills.jpg">
+  <meta name="theme-color" content="#f3f0ea">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://teresasooo2-ai.github.io/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
-
 <body>
-  <header>
-    <h1>Teresa So</h1>
-    <h3>Business Honors & MIS Major | Texas A&M University, Class of 2027</h3>
+  <a class="skip" href="#works">Skip to the paintings</a>
+  <header class="site-header">
+    <a class="wordmark" href="index.html">Teresa So</a>
+    <input class="nav-check" id="nav-toggle" type="checkbox" aria-controls="site-nav">
+    <label class="nav-toggle" for="nav-toggle"><span class="menu-open">Menu</span><span class="menu-close">Close</span></label>
+    <nav id="site-nav" class="site-nav" aria-label="Primary">
+      <a href="index.html" aria-current="page">Southern Light</a>
+      <a href="koi.html">Koi</a>
+      <a href="portraits.html">Portraits</a>
+      <a href="rodeo.html">Rodeo</a>
+      <a href="about.html">About</a>
+    </nav>
   </header>
-<div class="container">
-    <img src="ai headshotr.jpg" alt="Teresa So Headshot" width="400" height="500">
 
-    <section>
-      <h2>Education</h2>
-      <p><strong>Texas A&M University</strong>, College Station, TX — <em>May 2027</em><br>
-        B.B.A. in Business Honors and Management Information Systems, Studio Art Minor<br>
-        <strong>GPR:</strong> 3.826
-      </p>
+  <main>
+    <header class="exhibition-intro">
+      <p class="kicker">New paintings</p>
+      <h1>Southern Light</h1>
+      <p class="lede">A new body of work painted after study in New Zealand and Australia. Hills, a harbour, an ocean pool, and the long color of that coast.</p>
+    </header>
+
+    <div class="works" id="works">
+      <figure class="work" data-title="Green Country" data-meta="New Zealand">
+        <button class="work-open" type="button">
+          <img src="images/southern-hills.jpg" width="1024" height="769" alt="Painting of green hills, grazing sheep, thatched cottages, and a still pond under a pink clouded sky">
+        </button>
+        <figcaption>
+          <h2>Green Country</h2>
+          <p>New Zealand</p>
+        </figcaption>
+      </figure>
+
+      <figure class="work" data-title="The Walk" data-meta="Coast">
+        <button class="work-open" type="button">
+          <img src="images/southern-walk.jpg" width="1024" height="822" alt="Painting of two people walking a sandy shore beneath a large leaning tree, with turquoise water and boats beyond">
+        </button>
+        <figcaption>
+          <h2>The Walk</h2>
+          <p>Coast</p>
+        </figcaption>
+      </figure>
+
+      <figure class="work" data-title="Harbour" data-meta="Sydney">
+        <button class="work-open" type="button">
+          <img src="images/southern-harbour.jpg" width="768" height="1024" alt="Painting of the Sydney Opera House behind a dark sailing ship on blue water">
+        </button>
+        <figcaption>
+          <h2>Harbour</h2>
+          <p>Sydney</p>
+        </figcaption>
+      </figure>
+
+      <figure class="work" data-title="Icebergs" data-meta="Bondi Beach">
+        <button class="work-open" type="button">
+          <img src="images/southern-icebergs.jpg" width="1024" height="666" alt="Painting of the Bondi Icebergs ocean pool, the open sea, and the pink building on the cliff">
+        </button>
+        <figcaption>
+          <h2>Icebergs</h2>
+          <p>Bondi Beach</p>
+        </figcaption>
+      </figure>
+    </div>
+
+    <section class="earlier" aria-labelledby="earlier-title">
+      <div class="earlier-head">
+        <p class="kicker">Archive</p>
+        <h2 id="earlier-title">Earlier work</h2>
+      </div>
+      <a class="earlier-link" href="koi.html">
+        <img src="images/koi-fish-kiss.jpg" alt="" width="1010" height="800">
+        <span class="earlier-label">
+          <em>Collection</em>
+          <strong>Koi</strong>
+          <span>Solo exhibition, New York</span>
+        </span>
+      </a>
+      <a class="earlier-link" href="portraits.html">
+        <img src="images/portrait-ornament.jpg" alt="" width="637" height="800">
+        <span class="earlier-label">
+          <em>Collection</em>
+          <strong>Portraits</strong>
+          <span>Scholastic Art &amp; Writing</span>
+        </span>
+      </a>
+      <a class="earlier-link" href="rodeo.html">
+        <img src="images/rodeo-horse.jpg" alt="" width="585" height="716">
+        <span class="earlier-label">
+          <em>Collection</em>
+          <strong>Rodeo</strong>
+          <span>Houston Livestock Show</span>
+        </span>
+      </a>
     </section>
+  </main>
 
-    <section>
-      <h2>Experience</h2>
-      <ul>
-        <li><strong>Sewell, Houston, TX</strong> — Sales and Service Intern (May–Aug 2025)<br>
-        Delivered exceptional service using dealership systems; sold 12 Cadillacs through client engagement and product pitching.</li>
-
-        <li><strong>IntelliVest, College Station, TX</strong> — AI Financial Advising Project (May 2025–Present)<br>
-        Developed an AI platform using LLMs to analyze market data; designed UI mockups and branding assets.</li>
-
-        <li><strong>Residential Life, Texas A&M University</strong> — Residential Advisor (Mar 2024–Present)<br>
-        Enforced policies, mediated conflicts, and built community through events and programming.</li>
-
-        <li><strong>The Reach Project</strong> — Marketing Consultant (Sep–Dec 2024)<br>
-        Created brandbook, redesigned website, and led SWOT and reinvestment analyses.</li>
-
-        <li><strong>Texas Arts and Hearts</strong> — Founder (May 2019–May 2025)<br>
-        Founded non-profit donating artwork proceeds to cancer research via the American Cancer Society.</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Leadership</h2>
-      <ul>
-        <li><strong>Freshman Leaders in New Technology</strong> — Project Manager & Head of Design (Oct 2023–Present)</li>
-        <li><strong>Texas A&M Club Swim</strong> — Social Media Director (Sep 2023–Present)</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Involvement</h2>
-      <ul>
-        <li><strong>Association of Information Technology Professionals</strong> — Member (Aug 2025–Present)</li>
-        <li><strong>M.B. Zale Leadership Scholars</strong> — Member (May 2024–Present)</li>
-        <li><strong>Mays Business Honors Program</strong> — Member (Aug 2023–Present)</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Honors</h2>
-      <ul>
-        <li>Eli Jones Dean’s Choice 5-Year Full Ride Scholarship (2023–2028)</li>
-        <li>Miss Chinatown Houston 2024</li>
-        <li>General Motors Scholarship (2023–2027)</li>
-        <li>Dean’s Honor Roll — Fall 2024</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Skills</h2>
-      <p>C#, SolidWorks, AWS, Copilot, Gemini, Excel, PowerPoint, Adobe Illustrator, Photoshop, InDesign, Chinese</p>
-    </section>
-  </div>
-
-  <footer>
-    <p>This website was built with HTML and hosted on GitHub Pages.</p>
+  <footer class="site-footer">
+    <p>Teresa So</p>
+    <p>Sugar Land, Texas · <a href="resume.html">Resume</a></p>
   </footer>
+  <script src="js/gallery.js"></script>
 </body>
 </html>
